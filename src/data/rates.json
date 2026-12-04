@@ -2,24 +2,24 @@
   "$schema_note": "30yr_fixed, 15yr_fixed, heloc, and sofr_30day update automatically every Thursday via .github/workflows/update-rates.yml. 5_1_arm and pmi_typical are manual; review 5_1_arm at least every 90 days and update armReviewedAt.",
   "source": "Freddie Mac Primary Mortgage Market Survey (PMMS)",
   "sourceUrl": "https://www.freddiemac.com/pmms",
-  "asOf": "2026-11-25",
+  "asOf": "2026-12-03",
   "rates": {
     "30yr_fixed": 7.21,
-    "15yr_fixed": 6.54,
+    "15yr_fixed": 6.5,
     "5_1_arm": 6.43,
     "heloc": 8,
     "pmi_typical": 0.75,
-    "sofr_30day": 3.93
+    "sofr_30day": 3.94
   },
   "trend": {
-    "30yr_fixed_prior_week": 7.28,
-    "30yr_fixed_year_ago": 6.23,
-    "direction_weekly": "down"
+    "30yr_fixed_prior_week": 7.21,
+    "30yr_fixed_year_ago": 6.19,
+    "direction_weekly": "flat"
   },
   "derived": {
     "heloc": "prime + 1.0"
   },
   "armReviewedAt": "2026-10-07",
   "armSource": "MBA Weekly Mortgage Applications Survey, week ending 2026-10-02 (contract rate, 80% LTV)",
-  "sofrAsOf": "2026-11-25"
+  "sofrAsOf": "2026-12-03"
 }
